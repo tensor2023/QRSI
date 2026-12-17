@@ -1,0 +1,4 @@
+/tech_report.md
+/notebooks/
+__pycache__/
+*.py[cod]
